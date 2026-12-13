@@ -9,11 +9,11 @@ const ready=integrationReady(audienceConfig(),"subscribe");
   <h2 class="section-title">Worth Sharing</h2><p class="my-3">Useful discoveries, research, resources and things I’m learning — straight to your inbox.</p>
   {ready?<form action="/api/subscribe/" method="post" data-audience>
     <label for="newsletter-email">Email address</label><div class="signup-row"><input id="newsletter-email" name="email" type="email" autocomplete="email" inputmode="email" maxlength="254" required /><button type="submit" class="button">Keep me in the loop</button></div>
-    <label class="consent"><input type="checkbox" name="consent" value="yes" required /> I’d like to receive Worth Sharing from Omoshola. I’ve read the <a class="text-link" href="/privacy/">privacy policy</a>.</label>
+    <label class="consent"><input type="checkbox" name="consent" value="yes" required /> I’d like to receive Worth Sharing from Omoshola.</label>
     <input type="hidden" name="privacyVersion" value={SITE.privacyVersion} /><input type="hidden" name="source" value={source} />
     <div class="honeypot" aria-hidden="true"><label>Leave this empty<input name="website" tabindex="-1" autocomplete="off" /></label></div>
     <p role="status" aria-live="polite" aria-atomic="true" data-form-status></p>
     <p class="text-sm mt-3">Occasional emails. Unsubscribe anytime. Confirm your email before receiving the newsletter.</p>
-  </form>:<p>Email signup is currently unavailable. You can read everything here freely, or <a href="/rss.xml" class="text-link">follow by RSS</a>.</p>}
+  </form>:<p>Email signup is currently unavailable. You can read everything here freely, or <a href="/rss/" class="text-link">follow by RSS</a>.</p>}
 </div>}
 <script>import "@/scripts/audience-forms";</script>

@@ -125,7 +125,7 @@ The exact trusted-host list in astro.config.mjs includes the canonical domain an
 
 ## Contact and booking follow-up
 
-Main navigation is Resources → Writing → Contact me on desktop and mobile. Contact is at /contact/; /collaborate/ redirects there. The email appears only on Contact me as plain text with a copy action and manual-selection fallback. There are no native email-app/webmail launch links or email social/share entries. Correction and privacy contact links lead to /contact/. No mail-client calibration or paid service is needed. CSP form-action is restricted to self.
+Main navigation is Resources → Writing → Contact me on desktop and mobile. Contact is at /contact/; /collaborate/ redirects there. The email appears only on Contact me as plain text with a copy action and manual-selection fallback. There are no native email-app/webmail launch links or email social/share entries. Correction links lead to /contact/. The owner removed the Privacy route and its public links; collection remains disabled. No mail-client calibration or paid service is needed. CSP form-action is restricted to self.
 
 The unconfigured draft form and its helpers have been removed. The optional server-delivery form stays hidden unless its full existing configuration is enabled; Resend remains disabled. Any later integration must meet the owner's free-only requirement. Read the remaining optional contact/newsletter configuration gates above without treating those services as necessary for the current plain-email flow.
 

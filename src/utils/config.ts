@@ -5,8 +5,10 @@ export const SITE = {
   ogImage: "/images/omoshola-portrait-2026-800.webp",
   email: "owolabi.omoshola@outlook.com", privacyVersion: "2026-12-13", scheduledPostMargin: 0,
 };
-// Existing owner-supplied profiles. Instagram stays absent until its handle is verified.
+// Owner profiles. TikTok was supplied by the owner during release review.
 export const SOCIALS = [
+  { name: "Instagram", href: "https://www.instagram.com/omoshola__/", label: "Omoshola on Instagram", active: true },
+  { name: "TikTok", href: "https://www.tiktok.com/@morshola.me", label: "Omoshola on TikTok", active: true },
   { name: "GitHub", href: "https://github.com/omoshola-o", label: "Omoshola on GitHub", active: true },
   { name: "X", href: "https://x.com/HowolarbyM", label: "Omoshola on X", active: true },
   { name: "LinkedIn", href: "https://www.linkedin.com/in/omosholaowolabi/", label: "Omoshola on LinkedIn", active: true },

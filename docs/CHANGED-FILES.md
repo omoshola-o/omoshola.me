@@ -1,6 +1,6 @@
 # Changed-file inventory
 
-Branch overhaul/discovery-hub; compared with baseline 0203860. M = modified, D = deleted, A = added. This inventory is included in the authorized release commit. This lists all reviewable source/assets/docs; ignored generated output and local screenshots are separate.
+Release branch main; compared with baseline 0203860. M = modified, D = deleted, A = added. This inventory lists reviewable source/assets/docs in the authorized release; ignored build output and screenshots are separate.
 
 | Status | File |
 | --- | --- |
@@ -148,13 +148,14 @@ Branch overhaul/discovery-hub; compared with baseline 0203860. M = modified, D =
 | A | `src/pages/newsletter/index.astro` |
 | M | `src/pages/posts/[...slug].astro` |
 | M | `src/pages/posts/index.astro` |
-| A | `src/pages/privacy.astro` |
 | A | `src/pages/resources/[slug].astro` |
 | A | `src/pages/resources/index.astro` |
+| A | `src/pages/rss.astro` |
 | M | `src/pages/search.astro` |
 | M | `src/pages/tags/[tag].astro` |
 | A | `src/scripts/audience-forms.ts` |
 | A | `src/scripts/contact.ts` |
+| A | `src/scripts/copy-text.ts` |
 | A | `src/server/audience.ts` |
 | A | `src/server/config.ts` |
 | A | `src/server/providers.ts` |
@@ -171,7 +172,7 @@ Branch overhaul/discovery-hub; compared with baseline 0203860. M = modified, D =
 | M | `tsconfig.json` |
 | M | `vercel.json` |
 
-Total: 166 files (32 M, 23 D, 111 A).
+Total: 167 files (32 M, 23 D, 112 A).
 
 The 15 unapproved article files and CV/credentials/like code are deleted. The four retained article files have metadata-only additions; original body checksums, titles and dates match. All 20 original image files are unchanged and therefore absent from this changed-file table. The 46 added image files are non-destructive derivatives of the 17 eligible originals.
 

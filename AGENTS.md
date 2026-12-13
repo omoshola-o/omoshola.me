@@ -19,3 +19,5 @@
 - Keep interface copy concise. Avoid explaining obvious actions; retain only information that affects a meaningful decision or truthful delivery status.
 - Main navigation order is Resources, Writing, Contact me. Keep one compact email section with the plain address and copy action; do not restore a repeated contact-address section.
 - The owner authorized production replacement and Git push on 13 December 2026. Release to the existing omoshola.me project; future unrelated deployments, purchases and campaigns still require authorization.
+- Social profiles use accessible icons only, including Instagram at https://www.instagram.com/omoshola__/ and owner-supplied TikTok at https://www.tiktok.com/@morshola.me. Do not remove creator platforms because visitors arrive from them.
+- The owner removed the Privacy page and its links. Keep hosting/provider implementation details in private project documentation. Optional audience collection stays disabled until separately configured. Human RSS navigation goes to /rss/; /rss.xml remains the machine-readable feed.

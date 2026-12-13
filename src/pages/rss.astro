@@ -1,0 +1,27 @@
+---
+import BaseLayout from "@/layouts/BaseLayout.astro";
+import {SITE} from "@/utils/config";
+import {getPublishedPosts,formatDate} from "@/utils/posts";
+const posts=await getPublishedPosts();const feedUrl=SITE.url+"/rss.xml";
+---
+<BaseLayout title="RSS" description="Follow Omoshola’s writing in your feed reader.">
+  <main id="main-content" class="page-shell">
+    <p class="eyebrow">RSS</p><h1 class="page-title mt-3">Follow the feed.</h1>
+    <p class="page-lede">New writing, in your feed reader.</p>
+    <div class="mt-6"><p class="feed-address" data-feed-address>{feedUrl}</p>
+      <div class="contact-actions"><button type="button" class="button" data-copy-feed data-url={feedUrl} hidden>Copy feed URL</button><a class="text-link" href="/rss.xml" data-astro-reload>Open XML feed</a></div>
+      <p class="text-sm mt-3" role="status" aria-live="polite" data-feed-status></p>
+    </div>
+    <section class="hub-section" aria-labelledby="feed-latest"><h2 id="feed-latest" class="section-title">Latest writing</h2>
+      <ul class="content-list">{posts.map(post=><li><article class="py-5"><h3 class="text-lg font-semibold"><a class="text-link" href={`/posts/${post.id}/`}>{post.data.title}</a></h3><p class="text-sm mt-2"><time datetime={post.data.pubDatetime.toISOString()}>{formatDate(post.data.pubDatetime)}</time></p></article></li>)}</ul>
+    </section>
+  </main>
+</BaseLayout>
+<script>
+  import {copyText} from "@/scripts/copy-text";
+  function initFeed(){
+    const button=document.querySelector<HTMLButtonElement>("[data-copy-feed]");if(!button||button.dataset.ready)return;button.dataset.ready="true";button.hidden=false;
+    button.addEventListener("click",()=>copyText(button.dataset.url!,document.querySelector<HTMLElement>("[data-feed-address]")!,document.querySelector<HTMLElement>("[data-feed-status]")!,"Feed URL copied."));
+  }
+  initFeed();document.addEventListener("astro:page-load",initFeed);
+</script>

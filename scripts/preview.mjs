@@ -32,7 +32,9 @@ const server=http.createServer(async(req,res)=>{
   if(!info?.isFile()){path=root+"/404.html";res.statusCode=404;}
   res.setHeader("Content-Type",types[extname(path)]??"application/octet-stream");
   if(req.method==="HEAD"){res.end();return;}
-  createReadStream(path).pipe(res);
+  const stream=createReadStream(path);
+  stream.on("error",()=>{if(!res.headersSent)res.writeHead(503);if(!res.writableEnded)res.end("Preview is rebuilding. Please refresh.");});
+  stream.pipe(res);
  }catch{if(!res.headersSent)res.writeHead(500);res.end("Preview server error.");}
 });
 server.listen(port,"127.0.0.1",()=>console.log("Vercel artifact preview: http://127.0.0.1:"+port+" (audience integrations disabled)"));

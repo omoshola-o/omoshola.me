@@ -140,8 +140,10 @@ html[data-theme="dark"] {
 .skip-link:focus { top:1rem; }
 .profile-intro { display:flex; align-items:start; gap:1.5rem; }
 .profile-photo { width:112px; height:112px; border-radius:50%; object-fit:cover; object-position:center 15%; flex-shrink:0; }
-.social-links { display:flex; flex-wrap:wrap; gap:0 1rem; margin-top:.75rem; font-size:.8125rem; }
-.social-links a { display:inline-flex; align-items:center; min-height:44px; text-decoration:underline; text-decoration-style:dashed; text-underline-offset:4px; }
+.social-links { display:flex; flex-wrap:wrap; gap:.25rem; margin-top:.75rem; }
+.social-links a { display:inline-flex; align-items:center; justify-content:center; width:44px; height:44px; border-radius:.25rem; }
+.social-links a:hover { color:var(--accent); }
+.feed-address { overflow-wrap:anywhere; }
 .hub-section { max-width:none; padding:0; margin:2.25rem 0 0; }
 .section-title { font-size:1.125rem; font-weight:700; margin-bottom:1rem; }
 .section-header { display:flex; align-items:baseline; justify-content:space-between; gap:1rem; }

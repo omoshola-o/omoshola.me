@@ -8,8 +8,8 @@ let count=0;
 const legacy=await fetch(base+"/collaborate/",{redirect:"manual"});assert.equal(legacy.status,308);assert.equal(legacy.headers.get("location"),"/contact/");count++;
 for(const p of migration.retained){const slug=p.path.replace("src/content/blog/","").replace(".md","");const r=await fetch(base+"/posts/"+slug+"/");assert.equal(r.status,200);const html=await r.text();assert.ok(html.includes(p.title));count++;}
 for(const slug of removed){assert.equal((await fetch(base+"/posts/"+slug+"/")).status,404);count++;}
-for(const path of ["/credentials/","/resources/nonexistent/","/this-page-does-not-exist/"]){assert.equal((await fetch(base+path)).status,404);count++;}
-for(const path of ["/","/links/","/resources/","/posts/","/field-notes/","/collaborate/","/contact/","/about/","/privacy/","/search/","/rss.xml","/sitemap-index.xml","/pagefind/pagefind.js"]){
+for(const path of ["/privacy/","/credentials/","/resources/nonexistent/","/this-page-does-not-exist/"]){assert.equal((await fetch(base+path)).status,404);count++;}
+for(const path of ["/","/links/","/resources/","/posts/","/field-notes/","/collaborate/","/contact/","/about/","/rss/","/search/","/rss.xml","/sitemap-index.xml","/pagefind/pagefind.js"]){
  const r=await fetch(base+path);assert.equal(r.status,200,path);assert.ok(r.headers.get("content-security-policy")?.includes("form-action 'self'"));assert.ok(r.headers.get("content-security-policy")?.includes("script-src 'self'"));count++;
 }
 assert.equal((await fetch(base+"/posts",{redirect:"manual"})).status,308);

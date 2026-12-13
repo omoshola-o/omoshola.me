@@ -22,7 +22,7 @@ const script=mode==="layout"?
  page.on("pageerror",e=>errors.push(e.message));
  page.on("console",m=>{if(m.type()==="error")errors.push(m.text());});
  await page.addInitScript(()=>document.addEventListener("securitypolicyviolation",e=>{window.__csp??=[];window.__csp.push(e.violatedDirective+": "+e.blockedURI);}));
- const routes=["/","/links/","/posts/","/resources/","/field-notes/","/about/","/contact/","/privacy/","/newsletter/","/search/","/posts/2025/judging-at-hacknc-2025/","/posts/2025/the-night-i-told-my-friends-about-ifa-and-ai/","/posts/2025/ieee-encs-leadership-summit-duke/","/posts/2025/garp-charlotte-ai-risk-governance/"];
+ const routes=["/","/links/","/posts/","/resources/","/field-notes/","/about/","/contact/","/rss/","/newsletter/","/search/","/posts/2025/judging-at-hacknc-2025/","/posts/2025/the-night-i-told-my-friends-about-ifa-and-ai/","/posts/2025/ieee-encs-leadership-summit-duke/","/posts/2025/garp-charlotte-ai-risk-governance/"];
  for(const theme of ["dark","light"]){
   await page.goto("http://127.0.0.1:4321/");await page.evaluate(t=>localStorage.setItem("theme",t),theme);
  for(const width of [320,375,390,768,1024,1440]){
@@ -85,7 +85,7 @@ const script=mode==="layout"?
 }`:
 `async (page) => {
  const report=[];const failures=[];
- const routes=["/","/links/","/posts/","/resources/","/field-notes/","/about/","/contact/","/privacy/","/newsletter/","/search/","/posts/2025/judging-at-hacknc-2025/","/posts/2025/the-night-i-told-my-friends-about-ifa-and-ai/","/posts/2025/ieee-encs-leadership-summit-duke/","/posts/2025/garp-charlotte-ai-risk-governance/","/tags/","/tags/hackathon/"];
+ const routes=["/","/links/","/posts/","/resources/","/field-notes/","/about/","/contact/","/rss/","/newsletter/","/search/","/posts/2025/judging-at-hacknc-2025/","/posts/2025/the-night-i-told-my-friends-about-ifa-and-ai/","/posts/2025/ieee-encs-leadership-summit-duke/","/posts/2025/garp-charlotte-ai-risk-governance/","/tags/","/tags/hackathon/"];
  for(const theme of ["light","dark"]){
   await page.goto("http://127.0.0.1:4321/");await page.evaluate(t=>localStorage.setItem("theme",t),theme);
   for(const route of routes){
