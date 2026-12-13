@@ -1,0 +1,9 @@
+---
+import BaseLayout from "@/layouts/BaseLayout.astro";
+import CollectionView from "@/components/CollectionView.astro";
+import {getHubItems} from "@/utils/hub";
+const items=(await getHubItems()).filter(p=>p.kind==="field-note");
+---
+<BaseLayout title="Field Notes" description="Firsthand experiences, people and ideas encountered along the way.">
+  <main id="main-content" class="page-shell"><h1 class="page-title">Field Notes</h1><p class="page-lede">People, places and ideas encountered firsthand. Observations from the room, with room for interpretation.</p><CollectionView items={items} /></main>
+</BaseLayout>

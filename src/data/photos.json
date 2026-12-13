@@ -1,0 +1,523 @@
+[
+  {
+    "original": "public/assets/friends-gathering/IMG_2123.jpg",
+    "sha256": "4c3335401d75274f5b263d00224f7cdde53750fe15153e64ce13d4941fccea15",
+    "width": 1440,
+    "height": 2560,
+    "subject": "friends-gathering event photograph",
+    "context": "friends-gathering event photograph",
+    "rights": "Owner-supplied, previously published. No new releases evidenced; owner to review identifiable people before launch.",
+    "privacy": "No GPS IFD in baseline Pillow audit; EXIF exists in originals. Derivatives strip EXIF/IPTC/XMP. Originals remain unchanged at existing public paths.",
+    "placements": "Retained article for friends-gathering",
+    "derivatives": [
+      {
+        "path": "/images/assets-friends-gathering-IMG_2123-320.webp",
+        "width": 320,
+        "height": 569,
+        "bytes": 24842
+      },
+      {
+        "path": "/images/assets-friends-gathering-IMG_2123-800.webp",
+        "width": 800,
+        "height": 1422,
+        "bytes": 114574
+      },
+      {
+        "path": "/images/assets-friends-gathering-IMG_2123-1440.webp",
+        "width": 1440,
+        "height": 2560,
+        "bytes": 287710
+      }
+    ]
+  },
+  {
+    "original": "public/assets/garp-charlotte/IMG_4710.jpg",
+    "sha256": "9a68f016f7744b468d2aab7f84f2a8791188e96e7b43b6409a8945072bce96ad",
+    "width": 1440,
+    "height": 2560,
+    "subject": "garp-charlotte event photograph",
+    "context": "garp-charlotte event photograph",
+    "rights": "Owner-supplied, previously published. No new releases evidenced; owner to review identifiable people before launch.",
+    "privacy": "No GPS IFD in baseline Pillow audit; EXIF exists in originals. Derivatives strip EXIF/IPTC/XMP. Originals remain unchanged at existing public paths.",
+    "placements": "Retained article for garp-charlotte",
+    "derivatives": [
+      {
+        "path": "/images/assets-garp-charlotte-IMG_4710-320.webp",
+        "width": 320,
+        "height": 569,
+        "bytes": 19804
+      },
+      {
+        "path": "/images/assets-garp-charlotte-IMG_4710-800.webp",
+        "width": 800,
+        "height": 1422,
+        "bytes": 78948
+      },
+      {
+        "path": "/images/assets-garp-charlotte-IMG_4710-1440.webp",
+        "width": 1440,
+        "height": 2560,
+        "bytes": 191802
+      }
+    ]
+  },
+  {
+    "original": "public/assets/garp-charlotte/IMG_4712.jpg",
+    "sha256": "6e3bf9180e9280774acf1c889f716a9e040abd8e759b80c4ed90f7dcf27a4810",
+    "width": 1440,
+    "height": 2560,
+    "subject": "garp-charlotte event photograph",
+    "context": "garp-charlotte event photograph",
+    "rights": "Owner-supplied, previously published. No new releases evidenced; owner to review identifiable people before launch.",
+    "privacy": "No GPS IFD in baseline Pillow audit; EXIF exists in originals. Derivatives strip EXIF/IPTC/XMP. Originals remain unchanged at existing public paths.",
+    "placements": "Retained article for garp-charlotte",
+    "derivatives": [
+      {
+        "path": "/images/assets-garp-charlotte-IMG_4712-320.webp",
+        "width": 320,
+        "height": 569,
+        "bytes": 19766
+      },
+      {
+        "path": "/images/assets-garp-charlotte-IMG_4712-800.webp",
+        "width": 800,
+        "height": 1422,
+        "bytes": 85346
+      },
+      {
+        "path": "/images/assets-garp-charlotte-IMG_4712-1440.webp",
+        "width": 1440,
+        "height": 2560,
+        "bytes": 229102
+      }
+    ]
+  },
+  {
+    "original": "public/assets/garp-charlotte/IMG_4713.jpg",
+    "sha256": "3635adb607ab9743dfb4650559e8806d379adf2a16e16d8ea7fc5e6c57b0f04f",
+    "width": 1440,
+    "height": 2560,
+    "subject": "garp-charlotte event photograph",
+    "context": "garp-charlotte event photograph",
+    "rights": "Owner-supplied, previously published. No new releases evidenced; owner to review identifiable people before launch.",
+    "privacy": "No GPS IFD in baseline Pillow audit; EXIF exists in originals. Derivatives strip EXIF/IPTC/XMP. Originals remain unchanged at existing public paths.",
+    "placements": "Retained article for garp-charlotte",
+    "derivatives": [
+      {
+        "path": "/images/assets-garp-charlotte-IMG_4713-320.webp",
+        "width": 320,
+        "height": 569,
+        "bytes": 18474
+      },
+      {
+        "path": "/images/assets-garp-charlotte-IMG_4713-800.webp",
+        "width": 800,
+        "height": 1422,
+        "bytes": 66412
+      },
+      {
+        "path": "/images/assets-garp-charlotte-IMG_4713-1440.webp",
+        "width": 1440,
+        "height": 2560,
+        "bytes": 158260
+      }
+    ]
+  },
+  {
+    "original": "public/assets/hacknc/IMG_5168.jpg",
+    "sha256": "913e3757a73f94f08aa165065726ad99c64d678625a9beea3209d4341c032a23",
+    "width": 1440,
+    "height": 960,
+    "subject": "hacknc event photograph",
+    "context": "hacknc event photograph",
+    "rights": "Owner-supplied, previously published. No new releases evidenced; owner to review identifiable people before launch.",
+    "privacy": "No GPS IFD in baseline Pillow audit; EXIF exists in originals. Derivatives strip EXIF/IPTC/XMP. Originals remain unchanged at existing public paths.",
+    "placements": "Retained article for hacknc",
+    "derivatives": [
+      {
+        "path": "/images/assets-hacknc-IMG_5168-320.webp",
+        "width": 320,
+        "height": 213,
+        "bytes": 11964
+      },
+      {
+        "path": "/images/assets-hacknc-IMG_5168-800.webp",
+        "width": 800,
+        "height": 533,
+        "bytes": 38138
+      },
+      {
+        "path": "/images/assets-hacknc-IMG_5168-1440.webp",
+        "width": 1440,
+        "height": 960,
+        "bytes": 78486
+      }
+    ]
+  },
+  {
+    "original": "public/assets/hacknc/IMG_5169.jpg",
+    "sha256": "ef1a7e73eb3dd057b0bf021d2803392e2f6fa7e52a1eda96978e7f132577e541",
+    "width": 1440,
+    "height": 960,
+    "subject": "hacknc event photograph",
+    "context": "hacknc event photograph",
+    "rights": "Owner-supplied, previously published. No new releases evidenced; owner to review identifiable people before launch.",
+    "privacy": "No GPS IFD in baseline Pillow audit; EXIF exists in originals. Derivatives strip EXIF/IPTC/XMP. Originals remain unchanged at existing public paths.",
+    "placements": "Retained article for hacknc",
+    "derivatives": [
+      {
+        "path": "/images/assets-hacknc-IMG_5169-320.webp",
+        "width": 320,
+        "height": 213,
+        "bytes": 12802
+      },
+      {
+        "path": "/images/assets-hacknc-IMG_5169-800.webp",
+        "width": 800,
+        "height": 533,
+        "bytes": 41042
+      },
+      {
+        "path": "/images/assets-hacknc-IMG_5169-1440.webp",
+        "width": 1440,
+        "height": 960,
+        "bytes": 84496
+      }
+    ]
+  },
+  {
+    "original": "public/assets/hacknc/IMG_5170.jpg",
+    "sha256": "55a345f2d2c2226af3cf03ee50693fca237b7b939de0974a93034a2b3716eb8a",
+    "width": 1440,
+    "height": 960,
+    "subject": "hacknc event photograph",
+    "context": "hacknc event photograph",
+    "rights": "Owner-supplied, previously published. No new releases evidenced; owner to review identifiable people before launch.",
+    "privacy": "No GPS IFD in baseline Pillow audit; EXIF exists in originals. Derivatives strip EXIF/IPTC/XMP. Originals remain unchanged at existing public paths.",
+    "placements": "Retained article for hacknc",
+    "derivatives": [
+      {
+        "path": "/images/assets-hacknc-IMG_5170-320.webp",
+        "width": 320,
+        "height": 213,
+        "bytes": 12624
+      },
+      {
+        "path": "/images/assets-hacknc-IMG_5170-800.webp",
+        "width": 800,
+        "height": 533,
+        "bytes": 41220
+      },
+      {
+        "path": "/images/assets-hacknc-IMG_5170-1440.webp",
+        "width": 1440,
+        "height": 960,
+        "bytes": 85872
+      }
+    ]
+  },
+  {
+    "original": "public/assets/ieee-summit/IMG_4505.jpg",
+    "sha256": "52bee0c0e9502c282626c368d802a6ee8e5945a7ce6702327695ed83fc2285ff",
+    "width": 1440,
+    "height": 2560,
+    "subject": "ieee-summit event photograph",
+    "context": "ieee-summit event photograph",
+    "rights": "Owner-supplied, previously published. No new releases evidenced; owner to review identifiable people before launch.",
+    "privacy": "No GPS IFD in baseline Pillow audit; EXIF exists in originals. Derivatives strip EXIF/IPTC/XMP. Originals remain unchanged at existing public paths.",
+    "placements": "Retained article for ieee-summit",
+    "derivatives": [
+      {
+        "path": "/images/assets-ieee-summit-IMG_4505-320.webp",
+        "width": 320,
+        "height": 569,
+        "bytes": 28550
+      },
+      {
+        "path": "/images/assets-ieee-summit-IMG_4505-800.webp",
+        "width": 800,
+        "height": 1422,
+        "bytes": 151472
+      },
+      {
+        "path": "/images/assets-ieee-summit-IMG_4505-1440.webp",
+        "width": 1440,
+        "height": 2560,
+        "bytes": 379784
+      }
+    ]
+  },
+  {
+    "original": "public/assets/ieee-summit/IMG_4510.jpg",
+    "sha256": "b1f4cee34d592616182860e0d248726372333b36218f7946b6dadc2f68b179f0",
+    "width": 1440,
+    "height": 2560,
+    "subject": "ieee-summit event photograph",
+    "context": "ieee-summit event photograph",
+    "rights": "Owner-supplied, previously published. No new releases evidenced; owner to review identifiable people before launch.",
+    "privacy": "No GPS IFD in baseline Pillow audit; EXIF exists in originals. Derivatives strip EXIF/IPTC/XMP. Originals remain unchanged at existing public paths.",
+    "placements": "Retained article for ieee-summit",
+    "derivatives": [
+      {
+        "path": "/images/assets-ieee-summit-IMG_4510-320.webp",
+        "width": 320,
+        "height": 569,
+        "bytes": 13344
+      },
+      {
+        "path": "/images/assets-ieee-summit-IMG_4510-800.webp",
+        "width": 800,
+        "height": 1422,
+        "bytes": 56766
+      },
+      {
+        "path": "/images/assets-ieee-summit-IMG_4510-1440.webp",
+        "width": 1440,
+        "height": 2560,
+        "bytes": 137720
+      }
+    ]
+  },
+  {
+    "original": "public/assets/ieee-summit/IMG_4513.jpg",
+    "sha256": "edd818842a4cf16cf99648564b35f37284ed1a54f852e76920c75a83417dafe4",
+    "width": 1440,
+    "height": 2560,
+    "subject": "ieee-summit event photograph",
+    "context": "ieee-summit event photograph",
+    "rights": "Owner-supplied, previously published. No new releases evidenced; owner to review identifiable people before launch.",
+    "privacy": "No GPS IFD in baseline Pillow audit; EXIF exists in originals. Derivatives strip EXIF/IPTC/XMP. Originals remain unchanged at existing public paths.",
+    "placements": "Retained article for ieee-summit",
+    "derivatives": [
+      {
+        "path": "/images/assets-ieee-summit-IMG_4513-320.webp",
+        "width": 320,
+        "height": 569,
+        "bytes": 22286
+      },
+      {
+        "path": "/images/assets-ieee-summit-IMG_4513-800.webp",
+        "width": 800,
+        "height": 1422,
+        "bytes": 90988
+      },
+      {
+        "path": "/images/assets-ieee-summit-IMG_4513-1440.webp",
+        "width": 1440,
+        "height": 2560,
+        "bytes": 224046
+      }
+    ]
+  },
+  {
+    "original": "public/assets/ieee-summit/IMG_4519.jpg",
+    "sha256": "f5da6c94cc4120c98e2a4d877b927818a5e41de72e13de5896fe7505183a0b83",
+    "width": 1440,
+    "height": 2560,
+    "subject": "ieee-summit event photograph",
+    "context": "ieee-summit event photograph",
+    "rights": "Owner-supplied, previously published. No new releases evidenced; owner to review identifiable people before launch.",
+    "privacy": "No GPS IFD in baseline Pillow audit; EXIF exists in originals. Derivatives strip EXIF/IPTC/XMP. Originals remain unchanged at existing public paths.",
+    "placements": "Retained article for ieee-summit",
+    "derivatives": [
+      {
+        "path": "/images/assets-ieee-summit-IMG_4519-320.webp",
+        "width": 320,
+        "height": 569,
+        "bytes": 29684
+      },
+      {
+        "path": "/images/assets-ieee-summit-IMG_4519-800.webp",
+        "width": 800,
+        "height": 1422,
+        "bytes": 130906
+      },
+      {
+        "path": "/images/assets-ieee-summit-IMG_4519-1440.webp",
+        "width": 1440,
+        "height": 2560,
+        "bytes": 339872
+      }
+    ]
+  },
+  {
+    "original": "public/assets/ieee-summit/IMG_4522.jpg",
+    "sha256": "982bcb1f45c1a698d3a062cf8e0d1fd04cebc98efc7d946c86ecb22ccf7bd3db",
+    "width": 1440,
+    "height": 2560,
+    "subject": "ieee-summit event photograph",
+    "context": "ieee-summit event photograph",
+    "rights": "Owner-supplied, previously published. No new releases evidenced; owner to review identifiable people before launch.",
+    "privacy": "No GPS IFD in baseline Pillow audit; EXIF exists in originals. Derivatives strip EXIF/IPTC/XMP. Originals remain unchanged at existing public paths.",
+    "placements": "Retained article for ieee-summit",
+    "derivatives": [
+      {
+        "path": "/images/assets-ieee-summit-IMG_4522-320.webp",
+        "width": 320,
+        "height": 569,
+        "bytes": 14710
+      },
+      {
+        "path": "/images/assets-ieee-summit-IMG_4522-800.webp",
+        "width": 800,
+        "height": 1422,
+        "bytes": 63438
+      },
+      {
+        "path": "/images/assets-ieee-summit-IMG_4522-1440.webp",
+        "width": 1440,
+        "height": 2560,
+        "bytes": 169490
+      }
+    ]
+  },
+  {
+    "original": "public/omoshola-avatar.jpg",
+    "sha256": "5980b8635ccdb0f99f9bacfa58a75045d2ffceb499119f17f286e8435548947d",
+    "excluded": true,
+    "reason": "Owner excluded this image from reuse on 2026-12-13",
+    "placements": [],
+    "derivatives": []
+  },
+  {
+    "original": "public/omoshola-desk.jpg",
+    "sha256": "db0fc31e3e719570d6ee83c35480d16cef4ff78dfd50ab70927dff37c1a4e91d",
+    "excluded": true,
+    "reason": "Owner excluded this image from reuse on 2026-12-13",
+    "placements": [],
+    "derivatives": []
+  },
+  {
+    "original": "public/omoshola-focus.jpg",
+    "sha256": "5f24c6d15fb196e8b808aea5085e375e5ffaea29c6602487e9171b7b7ba02cf6",
+    "width": 800,
+    "height": 1066,
+    "subject": "Personal desk scene",
+    "context": "Personal desk scene",
+    "rights": "Owner-supplied, previously published. No new releases evidenced; owner to review identifiable people before launch.",
+    "privacy": "No GPS IFD in baseline Pillow audit; EXIF exists in originals. Derivatives strip EXIF/IPTC/XMP. Originals remain unchanged at existing public paths.",
+    "placements": "/about/ (expandable scenes)",
+    "derivatives": [
+      {
+        "path": "/images/omoshola-focus-320.webp",
+        "width": 320,
+        "height": 426,
+        "bytes": 25848
+      },
+      {
+        "path": "/images/omoshola-focus-800.webp",
+        "width": 800,
+        "height": 1066,
+        "bytes": 123262
+      }
+    ]
+  },
+  {
+    "original": "public/omoshola-headshot.jpeg",
+    "sha256": "d8c07e3060aa2b24d07dfced8b3bc4ee8b6f27885a212b9852494b95027506b4",
+    "excluded": true,
+    "reason": "Owner excluded this image from reuse on 2026-12-13",
+    "placements": [],
+    "derivatives": []
+  },
+  {
+    "original": "public/omoshola-portrait-2026.png",
+    "sha256": "5e5c374deda2e1cb57f3aff8711bdaacca13f523f7bde11ac7872a707f809209",
+    "width": 401,
+    "height": 430,
+    "subject": "Personal portrait",
+    "context": "Personal portrait",
+    "rights": "Owner-supplied, previously published. No new releases evidenced; owner to review identifiable people before launch.",
+    "privacy": "No GPS IFD in baseline Pillow audit; EXIF exists in originals. Derivatives strip EXIF/IPTC/XMP. Originals remain unchanged at existing public paths.",
+    "placements": "/, /links/, /about/, social preview",
+    "derivatives": [
+      {
+        "path": "/images/omoshola-portrait-2026-320.webp",
+        "width": 320,
+        "height": 343,
+        "bytes": 10464
+      },
+      {
+        "path": "/images/omoshola-portrait-2026-800.webp",
+        "width": 401,
+        "height": 430,
+        "bytes": 13996
+      }
+    ]
+  },
+  {
+    "original": "public/omoshola-thinking.jpg",
+    "sha256": "71475bd57bf05747c590aa01747c6b32c6be52a3c071bc324adf293a6446cc72",
+    "width": 800,
+    "height": 1066,
+    "subject": "Personal desk scene",
+    "context": "Personal desk scene",
+    "rights": "Owner-supplied, previously published. No new releases evidenced; owner to review identifiable people before launch.",
+    "privacy": "No GPS IFD in baseline Pillow audit; EXIF exists in originals. Derivatives strip EXIF/IPTC/XMP. Originals remain unchanged at existing public paths.",
+    "placements": "/about/ (expandable scenes)",
+    "derivatives": [
+      {
+        "path": "/images/omoshola-thinking-320.webp",
+        "width": 320,
+        "height": 426,
+        "bytes": 24918
+      },
+      {
+        "path": "/images/omoshola-thinking-800.webp",
+        "width": 800,
+        "height": 1066,
+        "bytes": 138632
+      }
+    ]
+  },
+  {
+    "original": "public/omoshola-working-alt.jpg",
+    "sha256": "1610aabfd1c3ebe24f17b54ed0625cba79e27d169bbd8b57f965e3d97a63e0d5",
+    "width": 800,
+    "height": 1066,
+    "subject": "Personal desk scene",
+    "context": "Personal desk scene",
+    "rights": "Owner-supplied, previously published. No new releases evidenced; owner to review identifiable people before launch.",
+    "privacy": "No GPS IFD in baseline Pillow audit; EXIF exists in originals. Derivatives strip EXIF/IPTC/XMP. Originals remain unchanged at existing public paths.",
+    "placements": "/resources/",
+    "derivatives": [
+      {
+        "path": "/images/omoshola-working-alt-320.webp",
+        "width": 320,
+        "height": 426,
+        "bytes": 21336
+      },
+      {
+        "path": "/images/omoshola-working-alt-800.webp",
+        "width": 800,
+        "height": 1066,
+        "bytes": 108370
+      }
+    ]
+  },
+  {
+    "original": "public/omoshola-working.jpg",
+    "sha256": "b14bdbe3b0f906222fd7b41bd03ac16003b468a0a8a2fd1c61bb5abd8050fdaf",
+    "width": 800,
+    "height": 1066,
+    "subject": "Personal desk scene",
+    "context": "Personal desk scene",
+    "rights": "Owner-supplied, previously published. No new releases evidenced; owner to review identifiable people before launch.",
+    "privacy": "No GPS IFD in baseline Pillow audit; EXIF exists in originals. Derivatives strip EXIF/IPTC/XMP. Originals remain unchanged at existing public paths.",
+    "placements": "/about/ (expandable scenes)",
+    "derivatives": [
+      {
+        "path": "/images/omoshola-working-320.webp",
+        "width": 320,
+        "height": 426,
+        "bytes": 21730
+      },
+      {
+        "path": "/images/omoshola-working-800.webp",
+        "width": 800,
+        "height": 1066,
+        "bytes": 106792
+      }
+    ]
+  }
+]

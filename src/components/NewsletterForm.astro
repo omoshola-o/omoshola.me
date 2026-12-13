@@ -1,56 +1,19 @@
 ---
+import {audienceConfig,integrationReady} from "@/server/config";
+import {SITE} from "@/utils/config";
+interface Props {standalone?:boolean;source?:string;}
+const {standalone=false,source="home"}=Astro.props;
+const ready=integrationReady(audienceConfig(),"subscribe");
 ---
-
-<section class="my-8 rounded-lg border border-border bg-muted/30 p-6">
-  <p class="mb-4 text-sm opacity-80">
-    New posts, research updates, and nerdy links straight to your inbox.
-  </p>
-  <form
-    action="#newsletter-placeholder"
-    method="POST"
-    class="flex flex-col gap-3 sm:flex-row"
-  >
-    <input
-      type="text"
-      name="name"
-      placeholder="Your Name"
-      class="flex-1 rounded-md border border-border bg-background px-4 py-2 text-sm text-foreground placeholder:opacity-50 focus:border-accent focus:outline-none focus:ring-2 focus:ring-accent/25"
-    />
-    <input
-      type="email"
-      name="email"
-      placeholder="Your Email"
-      required
-      class="flex-1 rounded-md border border-border bg-background px-4 py-2 text-sm text-foreground placeholder:opacity-50 focus:border-accent focus:outline-none focus:ring-2 focus:ring-accent/25"
-    />
-    <button
-      type="submit"
-      class="whitespace-nowrap rounded-md bg-accent px-6 py-2 text-sm font-medium text-background transition-colors hover:bg-accent/90"
-    >
-      Subscribe
-    </button>
-  </form>
-  <p class="mt-3 text-xs opacity-60">
-    2&times; per month, pure signal, zero fluff.
-  </p>
-</section>
-
-<script>
-  function initNewsletter() {
-    const form = document.querySelector(
-      'form[action="#newsletter-placeholder"]'
-    );
-    if (!form) return;
-    const btn = form.querySelector('button[type="submit"]');
-    if (!btn) return;
-
-    form.addEventListener("submit", () => {
-      btn.setAttribute("disabled", "true");
-      btn.textContent = "Subscribing\u2026";
-      btn.classList.add("opacity-70", "cursor-not-allowed");
-    });
-  }
-
-  initNewsletter();
-  document.addEventListener("astro:after-swap", initNewsletter);
-</script>
+{(ready||standalone)&&<div class="newsletter hub-section" data-pagefind-ignore>
+  <h2 class="section-title">Worth Sharing</h2><p class="my-3">Useful discoveries, research, resources and things I’m learning — straight to your inbox.</p>
+  {ready?<form action="/api/subscribe/" method="post" data-audience>
+    <label for="newsletter-email">Email address</label><div class="signup-row"><input id="newsletter-email" name="email" type="email" autocomplete="email" inputmode="email" maxlength="254" required /><button type="submit" class="button">Keep me in the loop</button></div>
+    <label class="consent"><input type="checkbox" name="consent" value="yes" required /> I’d like to receive Worth Sharing from Omoshola. I’ve read the <a class="text-link" href="/privacy/">privacy policy</a>.</label>
+    <input type="hidden" name="privacyVersion" value={SITE.privacyVersion} /><input type="hidden" name="source" value={source} />
+    <div class="honeypot" aria-hidden="true"><label>Leave this empty<input name="website" tabindex="-1" autocomplete="off" /></label></div>
+    <p role="status" aria-live="polite" aria-atomic="true" data-form-status></p>
+    <p class="text-sm mt-3">Occasional emails. Unsubscribe anytime. Confirm your email before receiving the newsletter.</p>
+  </form>:<p>Email signup is currently unavailable. You can read everything here freely, or <a href="/rss.xml" class="text-link">follow by RSS</a>.</p>}
+</div>}
+<script>import "@/scripts/audience-forms";</script>

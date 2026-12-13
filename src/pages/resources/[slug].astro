@@ -1,0 +1,8 @@
+---
+import {render} from "astro:content";
+import {getPublishedResources} from "@/utils/hub";
+import ResourceLayout from "@/layouts/ResourceLayout.astro";
+export async function getStaticPaths(){return(await getPublishedResources()).map(resource=>({params:{slug:resource.data.slug},props:{resource}}));}
+const {resource}=Astro.props;const {Content}=await render(resource);
+---
+<ResourceLayout resource={resource}><Content /></ResourceLayout>

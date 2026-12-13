@@ -5,6 +5,12 @@ pubDatetime: 2025-03-03
 tags: ["AI Systems", "AI Governance"]
 featured: true
 draft: false
+kind: perspective
+summary: "A conversation about AI, Ifa and the connections we make between traditions."
+cover:
+  path: /assets/friends-gathering/IMG_2123.jpg
+  alt: "Friends gathered around a dining table"
+disclosure: "Personal recollection and interpretation. Comparisons between Ifa and computing are analogies; historical claims in this retained account have not been independently reverified."
 ---
 
 It started the way most good conversations do. Nobody planned it.

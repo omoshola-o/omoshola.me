@@ -1,6 +1,7 @@
 ---
 import BaseLayout from "@/layouts/BaseLayout.astro";
-import PostCard from "@/components/PostCard.astro";
+import ContentCard from "@/components/ContentCard.astro";
+import {getHubItems} from "@/utils/hub";
 import { getPublishedPosts, getUniqueTags } from "@/utils/posts";
 import { slugifyTag } from "@/utils/slugifyTag";
 
@@ -20,6 +21,7 @@ export async function getStaticPaths() {
 }
 
 const { tagName, posts } = Astro.props;
+const hubItems=await getHubItems();
 ---
 
 <BaseLayout
@@ -55,14 +57,7 @@ const { tagName, posts } = Astro.props;
     <ul class="post-list-animate">
       {
         posts.map((post) => (
-          <PostCard
-            title={post.data.title}
-            description={post.data.description}
-            pubDatetime={post.data.pubDatetime}
-            modDatetime={post.data.modDatetime ?? undefined}
-            slug={post.id}
-            body={post.body ?? ""}
-          />
+          <li><ContentCard item={hubItems.find(item => item.id === post.id)!} headingLevel={2} /></li>
         ))
       }
     </ul>

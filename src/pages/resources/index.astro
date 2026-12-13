@@ -1,0 +1,14 @@
+---
+import BaseLayout from "@/layouts/BaseLayout.astro";
+import CollectionView from "@/components/CollectionView.astro";
+import Photo from "@/components/Photo.astro";
+import {getHubItems} from "@/utils/hub";
+const items=(await getHubItems()).filter(p=>p.id.startsWith("resources/"));
+---
+<BaseLayout title="Resource Library" description="Useful downloadable work with provenance, limitations and direct access. No email gate.">
+  <main id="main-content" class="page-shell"><h1 class="page-title">Resource Library</h1>
+    <p class="page-lede">Useful things to take with you. Every published resource includes its sources, limitations and a direct download. No email required.</p>
+    <CollectionView items={items} resources />
+    <figure class="resource-accent"><Photo src="/omoshola-working-alt.jpg" alt="Omoshola at his desk" sizes="180px" /><figcaption>Made with care. Published when useful.</figcaption></figure>
+  </main>
+</BaseLayout>

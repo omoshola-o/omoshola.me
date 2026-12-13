@@ -1,74 +1,22 @@
 export const SITE = {
-  title: "Omoshola Owolabi",
-  website: "https://omoshola.me",
-  description:
-    "Omoshola Owolabi — enterprise supply-chain systems engineering, planning and deep technology. Independent software, AI research and discoveries about connected systems.",
-  author: "Omoshola Owolabi",
-  handle: "@HowolarbyM",
-  url: "https://omoshola.me",
-  ogImage: "/omoshola-portrait-2026.png",
-  lightAndDarkMode: true,
-  postPerIndex: 10,
-  postPerPage: 10,
-  scheduledPostMargin: 15 * 60 * 1000, // 15 minutes
-  labUrl: "https://agentralabs.tech",
-  labName: "AGENTRA LABS",
-  githubProfile: "https://github.com/omoshola-o",
-  twitterProfile: "https://x.com/HowolarbyM",
-  linkedinProfile: "https://www.linkedin.com/in/omosholaowolabi/",
-  orcidProfile: "https://orcid.org/0009-0006-4089-0732",
-  scholarProfile: "https://scholar.google.com/citations?user=o89bIh4AAAAJ&hl=en",
-  researchgateProfile: "https://www.researchgate.net/profile/Omoshola-Owolabi-2",
+  title: "Omoshola", website: "https://omoshola.me",
+  description: "Curious about how things work, why they matter, and what we can build from them. Experiences, writing and useful discoveries from Omoshola.",
+  author: "Omoshola Owolabi", handle: "@HowolarbyM", url: "https://omoshola.me",
+  ogImage: "/images/omoshola-portrait-2026-800.webp",
+  email: "owolabi.omoshola@outlook.com", privacyVersion: "2026-12-13", scheduledPostMargin: 0,
 };
-
+// Existing owner-supplied profiles. Instagram stays absent until its handle is verified.
 export const SOCIALS = [
-  {
-    name: "GitHub",
-    href: "https://github.com/omoshola-o",
-    label: "Omoshola on GitHub",
-    active: true,
-  },
-  {
-    name: "X",
-    href: "https://x.com/HowolarbyM",
-    label: "Omoshola on X",
-    active: true,
-  },
-  {
-    name: "LinkedIn",
-    href: "https://www.linkedin.com/in/omosholaowolabi/",
-    label: "Omoshola on LinkedIn",
-    active: true,
-  },
-  {
-    name: "Agentra Labs",
-    href: "https://agentralabs.tech",
-    label: "AGENTRA LABS website",
-    active: true,
-  },
-  {
-    name: "Email",
-    href: "mailto:owolabi.omoshola@outlook.com",
-    label: "Send an email to Omoshola",
-    active: true,
-  },
+  { name: "GitHub", href: "https://github.com/omoshola-o", label: "Omoshola on GitHub", active: true },
+  { name: "X", href: "https://x.com/HowolarbyM", label: "Omoshola on X", active: true },
+  { name: "LinkedIn", href: "https://www.linkedin.com/in/omosholaowolabi/", label: "Omoshola on LinkedIn", active: true },
 ] as const;
-
-export const GITHUB_REPO = "https://github.com/omoshola-o/omoshola.me";
-
-export const SHARE_LINKS = [
-  { name: "X", href: "https://x.com/intent/tweet?text=", icon: "x" },
-  { name: "LinkedIn", href: "https://www.linkedin.com/sharing/share-offsite/?url=", icon: "linkedin" },
-  { name: "WhatsApp", href: "https://wa.me/?text=", icon: "whatsapp" },
-  { name: "Facebook", href: "https://www.facebook.com/sharer/sharer.php?u=", icon: "facebook" },
-  { name: "Telegram", href: "https://t.me/share/url?url=", icon: "telegram" },
-  { name: "Pinterest", href: "https://pinterest.com/pin/create/button/?url=", icon: "pinterest" },
-  { name: "Email", href: "mailto:?subject=", icon: "email" },
-] as const;
-
 export const NAV_ITEMS = [
-  { label: "Posts", href: "/posts" },
-  { label: "About", href: "/about" },
-  { label: "Credentials", href: "/credentials" },
-  { label: "Search", href: "/search" },
+  { label: "Resources", href: "/resources/" }, { label: "Writing", href: "/posts/" }, { label: "Contact me", href: "/contact/" },
+] as const;
+export const EXPLORE = [
+  { title: "Resource Library", href: "/resources/", description: "Downloadable work, with sources and context." },
+  { title: "Field Notes", href: "/field-notes/", description: "People, places and ideas encountered firsthand." },
+  { title: "Writing", href: "/posts/", description: "Stories, observations and connections." },
+  { title: "Contact me", href: "/contact/", description: "An idea, an opportunity, or a reason to talk." },
 ] as const;

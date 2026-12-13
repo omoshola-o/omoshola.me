@@ -1,0 +1,10 @@
+---
+import photos from "@/data/photos.json";
+interface Props { src:string; alt:string; class?:string; eager?:boolean; sizes?:string; }
+const {src,alt,class:className,eager=false,sizes="(max-width: 768px) calc(100vw - 32px), 736px"}=Astro.props;
+const photo=photos.find(p=>p.original===`public${src}`);
+if(!photo) throw new Error(`Photo missing from manifest: ${src}`);
+---
+<img src={photo.derivatives[1].path} srcset={photo.derivatives.map(d=>`${d.path} ${d.width}w`).join(", ")}
+  sizes={sizes} width={photo.width} height={photo.height} alt={alt} class={className}
+  loading={eager?"eager":"lazy"} fetchpriority={eager?"high":"auto"} decoding="async" />

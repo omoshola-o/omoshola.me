@@ -1,0 +1,7 @@
+---
+import ContentCard from "./ContentCard.astro";
+import type {HubItem} from "@/utils/hub";
+interface Props {items:HubItem[];}
+const {items}=Astro.props;
+---
+{items.length>0&&<section class="hub-section" data-pagefind-ignore><h2 class="section-title">Keep exploring</h2><ul class="content-list">{items.map(item=><li><ContentCard item={item} /></li>)}</ul></section>}

@@ -5,6 +5,12 @@ pubDatetime: 2025-10-13
 tags: ["Hackathon", "AI Systems", "Innovation"]
 featured: false
 draft: false
+kind: field-note
+summary: "A judging-floor encounter with students building a way to communicate through eye blinks."
+cover:
+  path: /assets/hacknc/IMG_5169.jpg
+  alt: "Judges and students on the HackNC floor"
+disclosure: "A firsthand account of a brief student demonstration, not a clinical evaluation. Medical effectiveness and patent advice in this retained account have not been independently verified."
 ---
 
 I did not know what to expect walking into the judging floor at HackNC 2025. I had read about the event beforehand, knew it was the largest hackathon in the Southeast, knew it was student-run out of UNC Chapel Hill, knew it draws over seven hundred participants. But knowing a number and standing inside the room where those seven hundred people have been working through the night are two very different experiences.

@@ -2,11 +2,12 @@
 import BaseLayout from "@/layouts/BaseLayout.astro";
 ---
 
-<BaseLayout title="Search" description="Search all blog posts">
+<BaseLayout noindex title="Search" description="Search published writing and resources">
   <main id="main-content" class="mx-auto w-full max-w-3xl px-4 pb-12">
     <h1 class="text-2xl font-semibold tracking-wide sm:text-3xl">Search</h1>
-    <p class="mt-2 mb-6 italic">Search all posts by keyword.</p>
+    <p class="mt-2 mb-6">Search the published writing and resources by keyword.</p>
     <div id="pagefind-search"></div>
+    <noscript><p>Search needs JavaScript. You can also <a class="text-link" href="/posts/">browse all writing</a>.</p></noscript>
   </main>
 </BaseLayout>
 
@@ -29,13 +30,20 @@ import BaseLayout from "@/layouts/BaseLayout.astro";
 
 <script>
   import { PagefindUI } from "@pagefind/default-ui";
+  import "@pagefind/default-ui/css/ui.css";
 
   function initPagefind() {
+    const root=document.querySelector<HTMLElement>('#pagefind-search');
+    if(!root || root.dataset.ready) return;
+    root.dataset.ready='true';
     new PagefindUI({
       element: "#pagefind-search",
       showSubResults: true,
       showImages: false,
+      bundlePath: "/pagefind/",
     });
+    const query=new URLSearchParams(location.search).get('q')?.slice(0,120);
+    if(query){const input=root.querySelector<HTMLInputElement>('input');if(input){input.value=query;input.dispatchEvent(new Event('input',{bubbles:true}));}}
   }
 
   initPagefind();

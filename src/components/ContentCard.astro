@@ -1,0 +1,17 @@
+---
+import type {HubItem} from "@/utils/hub";
+import {kindLabel} from "@/utils/hub";
+import {formatDate} from "@/utils/posts";
+import Photo from "./Photo.astro";
+interface Props {item:HubItem; featured?:boolean; headingLevel?:2|3;}
+const {item,featured=false,headingLevel=3}=Astro.props;
+const Heading=headingLevel===2?"h2":"h3";
+---
+<article class:list={["content-card",{"featured-item":featured}]}>
+  {item.cover && <Photo src={item.cover.path} alt={item.cover.alt} class="card-photo" sizes={featured?"(min-width: 640px) 160px, 100px":"(min-width: 640px) 96px, 72px"} />}
+  <div class="min-w-0">
+    <p class="eyebrow">{kindLabel(item.kind)} <span aria-hidden="true">·</span> <time datetime={item.date.toISOString()}>{formatDate(item.date)}</time></p>
+    <Heading class="mt-2 text-lg font-semibold leading-snug"><a class="text-accent hover:underline decoration-dashed underline-offset-4" href={item.href}>{item.title}</a></Heading>
+    <p class="mt-2 text-sm leading-relaxed">{item.summary}</p>
+  </div>
+</article>

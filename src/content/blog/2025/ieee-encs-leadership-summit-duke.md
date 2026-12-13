@@ -5,6 +5,12 @@ pubDatetime: 2025-10-06
 tags: ["IEEE", "AI Systems", "AI Governance"]
 featured: false
 draft: false
+kind: field-note
+summary: "Chips, agentic AI and the people who keep a local technical community moving."
+cover:
+  path: /assets/ieee-summit/IMG_4505.jpg
+  alt: "Duke and IEEE banner at the summit"
+disclosure: "Firsthand observations and personal interpretation from the summit; not a research report."
 ---
 
 I almost didn't go. Saturday mornings have a way of convincing you the couch is the better option. But I'd been seeing chatter about the IEEE ENCS Leadership Summit for weeks, and the fact that it was happening right at Duke made it hard to justify skipping.

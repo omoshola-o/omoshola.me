@@ -1,0 +1,44 @@
+---
+import ContentCard from "./ContentCard.astro";
+import type {HubItem} from "@/utils/hub";
+import {selectDiscovery} from "@/utils/discovery";
+interface Props {items:HubItem[];}
+const {items}=Astro.props;const initial=selectDiscovery(items);
+---
+{initial&&<section class="hub-section discovery" aria-labelledby="discovery-heading" data-discovery data-current={initial.id}>
+  <div class="section-header"><h2 id="discovery-heading" class="section-title">A discovery to start with</h2></div>
+  <div data-discovery-card><ContentCard item={initial} featured /></div>
+  <div class="discovery-controls"><p class="text-sm" data-discovery-hint>{initial.discoveryPinned?"A story I’m sharing right now.":"A different discovery each day."}</p>
+    <button type="button" class="text-link" data-another hidden>Show another <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true" focusable="false"><path d="M13 7a5 5 0 1 0-1 4M13 2v5H8" /></svg></button>
+  </div>
+  <p class="sr-only" role="status" aria-atomic="true" data-discovery-status></p>
+  {items.map(item=><template data-discovery-template data-id={item.id} data-title={item.title} data-pinned={String(item.discoveryPinned??false)}><ContentCard item={item} featured /></template>)}
+</section>}
+<script>
+  import {selectDiscovery,anotherDiscovery} from "@/utils/discovery";
+  function initDiscovery(){
+    document.querySelectorAll<HTMLElement>("[data-discovery]").forEach(root=>{
+      if(root.dataset.ready)return;root.dataset.ready="true";
+      const templates=Array.from(root.querySelectorAll<HTMLTemplateElement>("[data-discovery-template]"));
+      const items=templates.map(t=>({id:t.dataset.id!,title:t.dataset.title!,discoveryPinned:t.dataset.pinned==="true",template:t}));
+      const card=root.querySelector<HTMLElement>("[data-discovery-card]")!;
+      const status=root.querySelector<HTMLElement>("[data-discovery-status]")!;
+      const hint=root.querySelector<HTMLElement>("[data-discovery-hint]")!;
+      const button=root.querySelector<HTMLButtonElement>("[data-another]")!;
+      let current=selectDiscovery(items)!;const seen=new Set([current.id]);
+      function show(item:typeof current,announce=false){
+        current=item;root.dataset.current=item.id;
+        card.replaceChildren(item.template.content.cloneNode(true));
+        hint.textContent=item.discoveryPinned?"A story I’m sharing right now.":"A different discovery each day.";
+        if(announce)status.textContent="Now showing: "+item.title;
+        // Latest remains chronological, and never repeats the selected discovery.
+        const latest=Array.from(document.querySelectorAll<HTMLElement>("[data-latest-id]"));let count=0;
+        latest.forEach(row=>{row.hidden=row.dataset.latestId===item.id||count>=3;if(!row.hidden)count++;});
+      }
+      if(root.dataset.current!==current.id)show(current);
+      button.hidden=items.length<2;
+      button.addEventListener("click",()=>{const next=anotherDiscovery(items,current.id,seen);if(next){seen.add(next.id);show(next,true);}});
+    });
+  }
+  initDiscovery();document.addEventListener("astro:page-load",initDiscovery);
+</script>

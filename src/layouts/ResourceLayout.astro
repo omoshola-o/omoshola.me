@@ -1,0 +1,26 @@
+---
+import type {CollectionEntry} from "astro:content";
+import BaseLayout from "./BaseLayout.astro";
+import ArtifactDownload from "@/components/ArtifactDownload.astro";
+import EvidenceList from "@/components/EvidenceList.astro";
+import Disclosure from "@/components/Disclosure.astro";
+import RelatedContent from "@/components/RelatedContent.astro";
+import {getHubItems} from "@/utils/hub";
+import {formatDate} from "@/utils/posts";
+interface Props {resource:CollectionEntry<"resources">;}
+const {resource}=Astro.props;const d=resource.data;
+const related=(await getHubItems()).filter(p=>d.related.includes(p.id));
+---
+<BaseLayout title={d.title} description={d.summary}><main id="main-content" class="page-shell">
+  <a class="text-link text-sm" href="/resources/">← Resource Library</a>
+  <article data-pagefind-body><h1 class="page-title mt-6" data-pagefind-meta="title">{d.title}</h1><p class="page-lede">{d.summary}</p>
+    <p class="text-sm">{d.format} · Version {d.version} · Published {formatDate(d.published)}</p>
+    {d.updated&&<p class="text-sm mt-2">Updated {formatDate(d.updated)}{d.updatedReason&&` — ${d.updatedReason}`}</p>}
+    <h2 class="section-title mt-6">Who this helps</h2><p>{d.audience}</p>
+    <Disclosure text={d.disclosure} /><div class="prose my-8"><slot /></div>
+    <h2 class="section-title">Limitations</h2><p>{d.limitations}</p>
+    <h2 class="section-title mt-8">Download</h2><p class="my-3">Free, direct access. No subscription required. License: {d.license}.</p>
+    {d.artifacts.map(artifact=><ArtifactDownload artifact={artifact} />)}
+    <EvidenceList sources={d.sources} />
+  </article><RelatedContent items={related} />
+</main></BaseLayout>

@@ -7,19 +7,13 @@ export type BlogPost = CollectionEntry<"blog">;
 export async function getPublishedPosts(): Promise<BlogPost[]> {
   const posts = await getCollection("blog", ({ data }) => {
     if (data.draft) return false;
-    if (import.meta.env.PROD) {
-      return (
-        new Date(data.pubDatetime).getTime() <=
-        Date.now() + SITE.scheduledPostMargin
-      );
-    }
-    return true;
+    return new Date(data.pubDatetime).getTime() <= Date.now() + SITE.scheduledPostMargin;
   });
 
   return posts.sort(
     (a, b) =>
       new Date(b.data.pubDatetime).getTime() -
-      new Date(a.data.pubDatetime).getTime()
+      new Date(a.data.pubDatetime).getTime() || a.id.localeCompare(b.id)
   );
 }
 
@@ -36,6 +30,7 @@ export function formatDate(date: Date | string): string {
     year: "numeric",
     month: "short",
     day: "numeric",
+    timeZone: "UTC",
   });
 }
 

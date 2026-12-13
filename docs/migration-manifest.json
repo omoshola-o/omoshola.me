@@ -1,0 +1,115 @@
+{
+  "baselineCommit": "0203860",
+  "photos": [
+    {
+      "original": "public/assets/friends-gathering/IMG_2123.jpg",
+      "sha256": "4c3335401d75274f5b263d00224f7cdde53750fe15153e64ce13d4941fccea15"
+    },
+    {
+      "original": "public/assets/garp-charlotte/IMG_4710.jpg",
+      "sha256": "9a68f016f7744b468d2aab7f84f2a8791188e96e7b43b6409a8945072bce96ad"
+    },
+    {
+      "original": "public/assets/garp-charlotte/IMG_4712.jpg",
+      "sha256": "6e3bf9180e9280774acf1c889f716a9e040abd8e759b80c4ed90f7dcf27a4810"
+    },
+    {
+      "original": "public/assets/garp-charlotte/IMG_4713.jpg",
+      "sha256": "3635adb607ab9743dfb4650559e8806d379adf2a16e16d8ea7fc5e6c57b0f04f"
+    },
+    {
+      "original": "public/assets/hacknc/IMG_5168.jpg",
+      "sha256": "913e3757a73f94f08aa165065726ad99c64d678625a9beea3209d4341c032a23"
+    },
+    {
+      "original": "public/assets/hacknc/IMG_5169.jpg",
+      "sha256": "ef1a7e73eb3dd057b0bf021d2803392e2f6fa7e52a1eda96978e7f132577e541"
+    },
+    {
+      "original": "public/assets/hacknc/IMG_5170.jpg",
+      "sha256": "55a345f2d2c2226af3cf03ee50693fca237b7b939de0974a93034a2b3716eb8a"
+    },
+    {
+      "original": "public/assets/ieee-summit/IMG_4505.jpg",
+      "sha256": "52bee0c0e9502c282626c368d802a6ee8e5945a7ce6702327695ed83fc2285ff"
+    },
+    {
+      "original": "public/assets/ieee-summit/IMG_4510.jpg",
+      "sha256": "b1f4cee34d592616182860e0d248726372333b36218f7946b6dadc2f68b179f0"
+    },
+    {
+      "original": "public/assets/ieee-summit/IMG_4513.jpg",
+      "sha256": "edd818842a4cf16cf99648564b35f37284ed1a54f852e76920c75a83417dafe4"
+    },
+    {
+      "original": "public/assets/ieee-summit/IMG_4519.jpg",
+      "sha256": "f5da6c94cc4120c98e2a4d877b927818a5e41de72e13de5896fe7505183a0b83"
+    },
+    {
+      "original": "public/assets/ieee-summit/IMG_4522.jpg",
+      "sha256": "982bcb1f45c1a698d3a062cf8e0d1fd04cebc98efc7d946c86ecb22ccf7bd3db"
+    },
+    {
+      "original": "public/omoshola-avatar.jpg",
+      "sha256": "5980b8635ccdb0f99f9bacfa58a75045d2ffceb499119f17f286e8435548947d"
+    },
+    {
+      "original": "public/omoshola-desk.jpg",
+      "sha256": "db0fc31e3e719570d6ee83c35480d16cef4ff78dfd50ab70927dff37c1a4e91d"
+    },
+    {
+      "original": "public/omoshola-focus.jpg",
+      "sha256": "5f24c6d15fb196e8b808aea5085e375e5ffaea29c6602487e9171b7b7ba02cf6"
+    },
+    {
+      "original": "public/omoshola-headshot.jpeg",
+      "sha256": "d8c07e3060aa2b24d07dfced8b3bc4ee8b6f27885a212b9852494b95027506b4"
+    },
+    {
+      "original": "public/omoshola-portrait-2026.png",
+      "sha256": "5e5c374deda2e1cb57f3aff8711bdaacca13f523f7bde11ac7872a707f809209"
+    },
+    {
+      "original": "public/omoshola-thinking.jpg",
+      "sha256": "71475bd57bf05747c590aa01747c6b32c6be52a3c071bc324adf293a6446cc72"
+    },
+    {
+      "original": "public/omoshola-working-alt.jpg",
+      "sha256": "1610aabfd1c3ebe24f17b54ed0625cba79e27d169bbd8b57f965e3d97a63e0d5"
+    },
+    {
+      "original": "public/omoshola-working.jpg",
+      "sha256": "b14bdbe3b0f906222fd7b41bd03ac16003b468a0a8a2fd1c61bb5abd8050fdaf"
+    }
+  ],
+  "retained": [
+    {
+      "path": "src/content/blog/2025/garp-charlotte-ai-risk-governance.md",
+      "sha256": "4abf65dc0505b06638a3d07e20bebfa58d017d736c340f7a8946e4fd63cc93af",
+      "bodySha256": "b355c2282b5234c83eb70bae2478a73381af7e66688f7824b47d78f934b32f8d",
+      "title": "What the Risk Professionals Are Saying About AI",
+      "published": "2025-11-07"
+    },
+    {
+      "path": "src/content/blog/2025/ieee-encs-leadership-summit-duke.md",
+      "sha256": "d76d1543bad0153344f3a4dff5437fcbb4f90f2e066f2ad466b1d3e8a7432d50",
+      "bodySha256": "a93557427afe1a085e94df890ebc0d352d34ebe92db8d5e483a353cb441c9249",
+      "title": "What I Took Away from the IEEE ENCS Leadership Summit at Duke",
+      "published": "2025-10-06"
+    },
+    {
+      "path": "src/content/blog/2025/judging-at-hacknc-2025.md",
+      "sha256": "7a556ab8ef8366d3fd0a6436ebff335eded56d6ec2209351e246e403c689c371",
+      "bodySha256": "551dbff630a808f4ff97ad6f6e726115bf517a29b1b978aa42db8ab051901ee8",
+      "title": "What I Saw Judging at HackNC 2025",
+      "published": "2025-10-13"
+    },
+    {
+      "path": "src/content/blog/2025/the-night-i-told-my-friends-about-ifa-and-ai.md",
+      "sha256": "be32cad2a30614d4209c88a7b4981c0c924055d3d1bb34952e8a624cb55dfae3",
+      "bodySha256": "a28af4450954a77b5b6745a218e295692eeacd70009c8beb7259c71f9720eefd",
+      "title": "The Night I Told My Friends About Ifa and AI",
+      "published": "2025-03-03"
+    }
+  ]
+}

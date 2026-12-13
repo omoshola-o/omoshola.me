@@ -1,0 +1,6 @@
+---
+import {EXPLORE} from "@/utils/config";
+---
+<div class="explore-grid">
+  {EXPLORE.map(link=><a href={link.href} class="explore-link"><span class="font-semibold">{link.title} <span aria-hidden="true">↗</span></span><span class="mt-2 block text-sm leading-relaxed">{link.description}</span></a>)}
+</div>

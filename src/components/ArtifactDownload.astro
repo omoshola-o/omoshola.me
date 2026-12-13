@@ -1,0 +1,8 @@
+---
+interface Props {artifact:{path:string;mime:string;bytes:number;checksum:string;accessibility:string};}
+const {artifact:a}=Astro.props;
+---
+<div class="artifact"><a class="button" href={a.path} download>Download {a.path.split('/').at(-1)}</a>
+  <p class="text-sm mt-3">{(a.bytes/1024).toFixed(1)} KB · {a.mime}</p><p class="text-sm mt-2">{a.accessibility}</p>
+  <details class="text-sm mt-3"><summary>Verify this file</summary><p class="mt-2 break-all">SHA-256: {a.checksum}</p></details>
+</div>

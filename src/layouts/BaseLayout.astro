@@ -1,5 +1,5 @@
 ---
-import { ViewTransitions } from "astro:transitions";
+import { ClientRouter } from "astro:transitions";
 import Analytics from "@vercel/analytics/astro";
 import SpeedInsights from "@vercel/speed-insights/astro";
 import Header from "@/components/Header.astro";
@@ -17,6 +17,7 @@ interface Props {
   articleAuthor?: string;
   articleTags?: string[];
   profilePage?: boolean;
+  noindex?: boolean;
 }
 
 const {
@@ -29,6 +30,7 @@ const {
   articleAuthor,
   articleTags,
   profilePage,
+  noindex,
 } = Astro.props;
 ---
 
@@ -45,14 +47,26 @@ const {
       articleAuthor={articleAuthor}
       articleTags={articleTags}
       profilePage={profilePage}
+      noindex={noindex}
     />
-    <ViewTransitions />
+    <ClientRouter />
+    {import.meta.env.PUBLIC_ANALYTICS_ENABLED === "true" && <script is:inline>
+      function redactUsageEvent(event) {
+        const url = new URL(event.url);
+        if (url.pathname.startsWith('/api/') || url.pathname.startsWith('/newsletter/')) return null;
+        return {...event, url:url.origin+url.pathname};
+      }
+      window.webAnalyticsBeforeSend = redactUsageEvent;
+      window.speedInsightsBeforeSend = redactUsageEvent;
+    </script>}
   </head>
   <body>
     <Header />
     <slot />
     <Footer />
-    <Analytics />
-    <SpeedInsights />
+    {import.meta.env.PUBLIC_ANALYTICS_ENABLED === "true" && <>
+      <Analytics />
+      <SpeedInsights />
+    </>}
   </body>
 </html>

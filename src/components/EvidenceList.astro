@@ -1,0 +1,6 @@
+---
+interface Source {id:string;title:string;author:string;url:string;accessed:Date;locator:string;}
+interface Props {sources:Source[];}
+const {sources}=Astro.props;
+---
+{sources.length>0&&<section class="evidence-list"><h2 class="section-title">Sources & evidence</h2><ol>{sources.map(s=><li id={`source-${s.id}`}><a class="text-link" href={s.url}>{s.title}</a> — {s.author}. {s.locator} <span class="text-sm">(Accessed {s.accessed.toISOString().slice(0,10)})</span></li>)}</ol></section>}

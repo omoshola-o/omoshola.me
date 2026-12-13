@@ -5,6 +5,12 @@ pubDatetime: 2025-11-07
 tags: ["AI Governance", "Risk Intelligence", "Innovation"]
 featured: false
 draft: false
+kind: field-note
+summary: "What changes when you hear from the people who have to govern the systems engineers build."
+cover:
+  path: /assets/garp-charlotte/IMG_4710.jpg
+  alt: "The AI risk panel at GARP Charlotte"
+disclosure: "Firsthand event notes and personal interpretation. Reported statistics and regulatory references reflect the original account and have not been reverified as current guidance."
 ---
 
 The registration confirmation came in a few weeks before the event. Charlotte, North Carolina Chapter Meeting, Global Association of Risk Professionals. Topic: Artificial Intelligence: Risk, Governance, and Emerging Challenges. Wednesday evening, 5:30 PM. I cleared the calendar.

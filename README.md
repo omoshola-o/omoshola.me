@@ -1,28 +1,29 @@
 # omoshola.me
 
-Personal site of Omoshola Owolabi — AI researcher and engineer working on financial risk intelligence, explainable AI, and agentic systems infrastructure.
+Omoshola's personal discovery hub: firsthand stories, writing and a resource library. Built on the existing Astro 5, Tailwind 4, TypeScript, MD/MDX, Vercel and Pagefind foundation.
 
-Built with [Astro 5](https://astro.build), [Tailwind CSS v4](https://tailwindcss.com), TypeScript, and MDX. Deployed on [Vercel](https://vercel.com).
+Use Node 22.18+ (22.x).
 
-## Running locally
-
-```bash
-npm install
+```sh
+npm ci
+npm run lint
+npm run content:check
+npm test
 npm run build
 npm run preview
 ```
 
-The dev server (`npm run dev`) works for most changes. For full search and pagefind support, use `npm run build` + `npm run preview`.
+Open http://127.0.0.1:4321. The preview serves the actual Vercel build artifact, including Pagefind, and cannot send email. Run `npm run test:http` against it. Development editing uses `npm run dev`.
 
-## Stack
+- [Implementation report and remaining launch gates](docs/IMPLEMENTATION-REPORT.md)
+- [Exact configuration, deployment and rollback](docs/OPERATIONS.md)
+- [Contact, Outlook scheduling and discovery](docs/CONTACT-AND-DISCOVERY.md)
+- [Architecture decisions](docs/DECISIONS.md)
+- [Editorial publishing and corrections](docs/EDITORIAL-WORKFLOW.md)
+- [Changed-file inventory](docs/CHANGED-FILES.md)
+- [Photo inventory, reuse and exclusions](docs/PHOTOGRAPHY.md)
+- [Owner's product/engineering contract](docs/contract/START-HERE.md)
 
-- **Astro 5** — static site generation with content collections
-- **Tailwind CSS v4** — CSS-first configuration, no `tailwind.config.mjs`
-- **MDX** — markdown with inline HTML components for post visuals
-- **Pagefind** — static search, generated at build time
-- **Vercel** — deployment with security headers
+No downloadable resources or subscribers are invented. Signup is hidden until configured; contact uses the verified existing email. All twenty original photos are preserved; three are excluded from reuse at the owner's request. Only four approved articles remain in active source/output.
 
-## License
-
-- Blog posts and writing: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
-- Code and components: [MIT](https://opensource.org/licenses/MIT)
+Original writing license: CC BY 4.0. Original code license: MIT, as stated by the previous project README. Photo/third-party rights require separate owner review; no new rights are inferred.

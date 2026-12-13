@@ -1,0 +1,14 @@
+---
+import BaseLayout from "@/layouts/BaseLayout.astro";
+import ProfileIntro from "@/components/ProfileIntro.astro";
+import Discovery from "@/components/Discovery.astro";
+import ExploreLinks from "@/components/ExploreLinks.astro";
+import {getHubItems} from "@/utils/hub";
+const items=await getHubItems();
+---
+<BaseLayout title="Start here" description="Find Omoshola’s featured story, writing and resource library.">
+  <main id="main-content" class="page-shell hub"><ProfileIntro />
+    <Discovery items={items} />
+    <section class="hub-section"><h2 class="section-title">Explore</h2><ExploreLinks /></section>
+  </main>
+</BaseLayout>

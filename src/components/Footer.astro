@@ -1,26 +1,8 @@
 ---
-import Hr from "./Hr.astro";
 import SocialIcons from "./SocialIcons.astro";
-
-export interface Props {
-  noMarginTop?: boolean;
-}
-
-const { noMarginTop = false } = Astro.props;
 ---
-
-<footer class:list={["w-full", { "mt-auto": !noMarginTop }]}>
-  <Hr noPadding />
-  <div
-    class="flex flex-col items-center justify-between py-6 sm:flex-row-reverse sm:py-4"
-  >
-    <SocialIcons centered />
-    <div
-      class="my-2 flex flex-col items-center whitespace-nowrap sm:flex-row"
-    >
-      <span class="hover:text-accent">
-        CC BY 4.0 &middot; Code MIT
-      </span>
-    </div>
-  </div>
+<footer class="site-footer w-full mt-auto" data-pagefind-ignore>
+  <p class="font-semibold">Omoshola <span class="font-normal">· Stay curious.</span></p>
+  <nav aria-label="Footer" class="mt-3 flex flex-wrap gap-x-5 gap-y-2"><a href="/about/">About</a><a href="/contact/">Contact</a><a href="/privacy/">Privacy</a><a href="/rss.xml">RSS</a></nav>
+  <SocialIcons /><p class="text-xs mt-3">© {new Date().getFullYear()} Omoshola Owolabi</p>
 </footer>
